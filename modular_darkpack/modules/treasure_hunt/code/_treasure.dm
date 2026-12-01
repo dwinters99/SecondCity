@@ -11,8 +11,16 @@
 	var/list/possible_treasure_colors = list()
 	var/list/possible_icon_states = list("skub")
 
+	var/rarity // hey, it's me.
+
 /obj/item/treasure/Initialize(mapload)
 	. = ..()
+	if(!possible_treasure_colors.len)
+		var/rand_color = rgb2num(ready_random_color(), COLORSPACE_HSL)
+		rand_color[3] = max(rand_color[3], 25)
+
+		possible_treasure_colors = list(rand_color)
+
 	if(generate_treasure_name)
 		name = generate_treasure_name()
 
@@ -22,6 +30,5 @@
 	if(isnull(icon_state))
 		icon_state = pick(possible_icon_states)
 
-	color = treasure_color || pick(possible_treasure_colors)
-
-///obj/item/treasure
+	if(!color == "#FFFFFF") // if we've been given a color somehow, just leave it
+		color = pick(possible_treasure_colors)
