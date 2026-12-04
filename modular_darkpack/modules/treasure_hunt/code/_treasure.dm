@@ -11,7 +11,10 @@
 	var/list/possible_treasure_colors = list()
 	var/list/possible_icon_states = list("skub")
 
-	var/rarity // hey, it's me.
+	var/rarity RARITY_WORTHLESS // hey, it's me.
+
+	var/appraised
+	var/alist/appraisers = list() // Alist of people who've tried to appraise this, indexed by mob reference with value of FALSE or TRUE
 
 /obj/item/treasure/Initialize(mapload)
 	. = ..()
@@ -32,3 +35,8 @@
 
 	if(!color == "#FFFFFF") // if we've been given a color somehow, just leave it
 		color = pick(possible_treasure_colors)
+
+	AddComponent(/datum/component/selling, cost_from_rarity(), "treasure", FALSE)
+
+/obj/item/treasure/proc/cost_from_rarity()
+	if(isnull(rarity))

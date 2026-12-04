@@ -117,29 +117,3 @@ GLOBAL_LIST_INIT(treasure_objects, world.file2list("modular_darkpack/modules/tre
 		generated_name = "[t_obj]"
 
 	return generated_name
-
-#warn test verb in here
-/client/verb/font_test()
-	set category = "ZZZZZZZdebug"
-	set name = "treasure desc"
-	set desc = "See all of your achievements!"
-
-	to_chat(src, "[compose_treasure_description(src)]")
-
-/obj/item/treasure/proc/generate_treasure_name()
-	var/t_adj = pick(GLOB.treasure_adjectives)
-	var/t_noun = pick(GLOB.treasure_nouns)
-	var/t_obj = pick(GLOB.treasure_objects)
-
-	var/generated_name = name
-
-	if(prob(25))
-		generated_name = "[t_adj] [t_noun] [t_obj]"
-	else if(prob(33))
-		generated_name = "[t_adj] [t_obj]"
-	else if(prob(50))
-		generated_name = "[t_noun] [t_obj]"
-	else
-		generated_name = "[t_obj]"
-
-	return generated_name
