@@ -20,12 +20,13 @@
 	#define TREASURE_CHANCE 1/2 CHANCE_TO_DROP // Twice as common as artifacts, 6.25%
 		#define TREASURE_CHANCE_WORTHLESS 1/2 CHANCE_TO_DROP
 		#define TREASURE_CHANCE_USEFUL 1/2 CHANCE_TO_DROP
-			#define TREASURE_CHANCE_COMMON 1 CHANCE_TO_DROP
-			#define TREASURE_CHANCE_UNCOMMON 1/10 CHANCE_TO_DROP
-			#define TREASURE_CHANCE_RARE 1/25 CHANCE_TO_DROP // Rare treasure and above can be divined by magick, only giving area if not yet dug up or prospected.
-			#define TREASURE_CHANCE_EPIC 1/50 CHANCE_TO_DROP
-			#define TREASURE_CHANCE_LEGENDARY 1/100 CHANCE_TO_DROP
-			#define TREASURE_CHANCE_MYTHIC 1/1000 CHANCE_TO_DROP
+			#define TREASURE_CHANCE_COMMON 1/10 CHANCE_TO_DROP
+			#define TREASURE_CHANCE_UNCOMMON 1/100 CHANCE_TO_DROP
+			#define TREASURE_CHANCE_RARE 1/250 CHANCE_TO_DROP // Rare treasure and above can be divined by magick, only giving area if not yet dug up or prospected.
+			#define TREASURE_CHANCE_EPIC 1/500 CHANCE_TO_DROP
+			#define TREASURE_CHANCE_LEGENDARY 1/1000 CHANCE_TO_DROP
+			#define TREASURE_CHANCE_EXOTIC 1/2500 CHANCE_TO_DROP
+			#define TREASURE_CHANCE_MYTHIC 1/5000 CHANCE_TO_DROP
 			#define TREASURE_CHANCE_UNIQUE 1/10000 CHANCE_TO_DROP // Once we spawn one of these, we can't find anymore until it's sold or destroyed.
 
 /obj/effect/spawner/random/metal_detecting
@@ -73,11 +74,15 @@
 
 /obj/effect/spawner/random/metal_detecting/useful/novel/treasure/valuable
 	loot = list(
+		/obj/item/treasure/very_common = TREASURE_CHANCE_COMMON,
 		/obj/item/treasure/common = TREASURE_CHANCE_COMMON,
 		/obj/item/treasure/uncommon = TREASURE_CHANCE_UNCOMMON,
+		/obj/item/treasure/very_uncommon = TREASURE_CHANCE_UNCOMMON,
 		/obj/item/treasure/rare = TREASURE_CHANCE_RARE,
+		/obj/item/treasure/very_rare = TREASURE_CHANCE_RARE,
 		/obj/item/treasure/epic = TREASURE_CHANCE_EPIC,
 		/obj/item/treasure/legendary = TREASURE_CHANCE_LEGENDARY,
+		/obj/item/treasure/exotic = TREASURE_CHANCE_EXOTIC,
 		/obj/item/treasure/mythic = TREASURE_CHANCE_MYTHIC,
 		/obj/item/treasure/unique = TREASURE_CHANCE_UNIQUE,
 		)

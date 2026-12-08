@@ -435,6 +435,7 @@
 #include "code\__DEFINES\traits\declarations.dm"
 #include "code\__DEFINES\traits\macros.dm"
 #include "code\__DEFINES\traits\sources.dm"
+#include "code\__DEFINES\~darkpack\_treasure_defines.dm"
 #include "code\__DEFINES\~darkpack\admin_categories.dm"
 #include "code\__DEFINES\~darkpack\aggravated_damage.dm"
 #include "code\__DEFINES\~darkpack\alerts.dm"
