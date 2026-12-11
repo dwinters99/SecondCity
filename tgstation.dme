@@ -8226,6 +8226,7 @@
 #include "modular_darkpack\modules\treasure_hunt\code\_treasure.dm"
 #include "modular_darkpack\modules\treasure_hunt\code\drop_table.dm"
 #include "modular_darkpack\modules\treasure_hunt\code\treasure_procs.dm"
+#include "modular_darkpack\modules\treasure_hunt\code\treasure_subsystem.dm"
 #include "modular_darkpack\modules\umbra\code\areas.dm"
 #include "modular_darkpack\modules\umbra\code\minesweeper.dm"
 #include "modular_darkpack\modules\umbra\code\parallax.dm"

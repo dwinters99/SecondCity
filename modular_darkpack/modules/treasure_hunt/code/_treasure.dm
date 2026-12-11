@@ -18,6 +18,8 @@
 
 	var/mapped = FALSE // Used in checks of how many of a specific treasure there are
 
+	var/buried = FALSE
+
 /obj/item/treasure/Initialize(mapload)
 	. = ..()
 	if(mapload)
@@ -40,6 +42,9 @@
 
 	if(!color == "#FFFFFF") // if we've been given a color somehow, just leave it
 		color = pick(possible_treasure_colors)
+
+	if(!(rarity in list(TREASURE_RARITY_WORTHLESS, TREASURE_RARITY_VERY_COMMON, TREASURE_RARITY_UNCOMMON, TREASURE_RARITY_VERY_UNCOMMON)))
+		//SStreasure.allocate_to_rarity_list(src)
 
 	AddComponent(/datum/component/selling, rarity_string_to_value(rarity), "treasure", FALSE)
 
@@ -80,3 +85,10 @@
 /obj/item/treasure/unique
 	rarity = TREASURE_RARITY_UNIQUE
 
+/obj/item/treasure/unique/Initialize(mapload)
+	. = ..()
+	//if(!SStreasure.unique_item)
+	//	SStreasure.unique_item = src
+	//else
+	//	new /obj/effect/spawner/random/metal_detecting/useful/novel/treasure/valuable
+	//	return INITIALIZE_HINT_QDEL
