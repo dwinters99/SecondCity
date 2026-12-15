@@ -21,6 +21,11 @@
 	// is this able to be classified as a domain? e.g, territorial flaw, later political implementation
 	var/domain = FALSE
 
+	// is treasure elligible to spawn here? this will cause very turf in the area to be iterated through once by SStreasure
+	var/can_spawn_treasure = TRUE
+	// Allows spawning treasure on turfs we haven't marked as valid. Invalid turfs are always dug with pickaxe
+	var/spawn_treasure_invalid_turfs = FALSE
+
 /area/vtm/proc/break_elysium()
 	if (zone_type != ZONE_MASQUERADE)
 		return
