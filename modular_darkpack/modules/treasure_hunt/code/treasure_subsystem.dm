@@ -27,29 +27,30 @@ SUBSYSTEM_DEF(treasure)
 		/turf/open/misc/dirt/rails
 	)
 	/// An ultra rare item we are only allowed to spawn one of
-	var/obj/item/treasure/unique // highlander
+	var/obj/item/treasure/unique/unique_item // highlander
 
 	/// Alist of treasure item  = rarity
-	var/list/buried_treasure = list()
+	var/list/buried_treasures = list()
 
 	/// List of all turfs that yield loot when dug. Turfs are removed when dug up and replenished on fire()
 	var/list/treasure_spots = list()
 
 /datum/controller/subsystem/treasure/stat_entry(msg)
+	var/unique_item_turf = get_turf(unique_item)
 	msg = "[buried_treasures.len] treasures spawned | [treasure_spots.len] possible dig spots"
 	if(!elligible_areas.len)
 		msg += "\nNo elligible areas allocated!"
 	if(unique_item)
-		msg += "\nUnique item spawned! Location: [AREACOORD(get_turf(unique_item))]"
+		msg += "\nUnique item spawned!"
 	return ..()
 
 /datum/controller/subsystem/treasure/Initialize()
-	for(var/area in GLOB.areas)
-		if(area.can_spawn_treasure && !(area in elligible_areas))
-			elligible_areas += area
+	for(var/area/vtm/our_area in GLOB.areas)
+		if(our_area.can_spawn_treasure && !(our_area in elligible_areas))
+			elligible_areas += our_area
 	if(!elligible_areas.len)
 		return SS_INIT_NO_NEED // Halt init if we don't have anywhere to spawn anyways.
 
-	for(var/valid_area in elligible_areas)
-		for()
+//	for(var/valid_area in elligible_areas)
+//		for()
 

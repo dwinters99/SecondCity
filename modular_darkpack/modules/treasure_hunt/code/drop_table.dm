@@ -26,7 +26,7 @@
 			#define TREASURE_CHANCE_EPIC 1/500 CHANCE_TO_DROP
 			#define TREASURE_CHANCE_LEGENDARY 1/1000 CHANCE_TO_DROP
 			#define TREASURE_CHANCE_EXOTIC 1/2500 CHANCE_TO_DROP
-			#define TREASURE_CHANCE_MYTHIC 1/5000 CHANCE_TO_DROP
+			#define TREASURE_CHANCE_MYTHICAL 1/5000 CHANCE_TO_DROP
 			#define TREASURE_CHANCE_UNIQUE 1/10000 CHANCE_TO_DROP // Once we spawn one of these, we can't find anymore until it's sold or destroyed.
 
 /obj/effect/spawner/random/metal_detecting
@@ -83,6 +83,6 @@
 		/obj/item/treasure/epic = TREASURE_CHANCE_EPIC,
 		/obj/item/treasure/legendary = TREASURE_CHANCE_LEGENDARY,
 		/obj/item/treasure/exotic = TREASURE_CHANCE_EXOTIC,
-		/obj/item/treasure/mythic = TREASURE_CHANCE_MYTHIC,
+		/obj/item/treasure/mythical = TREASURE_CHANCE_MYTHIC,
 		/obj/item/treasure/unique = TREASURE_CHANCE_UNIQUE,
 		)
