@@ -25,25 +25,25 @@
 #define JOB_SENESCHAL "Seneschal"
 #define JOB_TOWERWORK "Tower Employee"
 
-//Primogens
-#define JOB_PRIMOGEN_TOREADOR "Primogen Toreador"
-#define JOB_PRIMOGEN_BANU_HAQIM "Primogen Banu Haqim"
-#define JOB_PRIMOGEN_LASOMBRA "Primogen Lasombra"
-#define JOB_PRIMOGEN_MALKAVIAN "Primogen Malkavian"
-#define JOB_PRIMOGEN_NOSFERATU "Primogen Nosferatu"
-#define JOB_PRIMOGEN_VENTRUE "Primogen Ventrue"
+//Primogens // APOC EDIT CHANGE START - JOBS - Changing the order of words for parity with Duskborn Primogen
+#define JOB_PRIMOGEN_TOREADOR "Toreador Primogen"
+#define JOB_PRIMOGEN_BANU_HAQIM "Banu Haqim Primogen"
+#define JOB_PRIMOGEN_LASOMBRA "Lasombra Primogen"
+#define JOB_PRIMOGEN_MALKAVIAN "Malkavian Primogen"
+#define JOB_PRIMOGEN_NOSFERATU "Nosferatu Primogen"
+#define JOB_PRIMOGEN_VENTRUE "Ventrue Primogen" // APOC EDIT CHANGE END - JOBS
 
 //Anarch
 #define JOB_BARON "Baron"
-#define JOB_TAPSTER "The Anarchy Rose Employee" // APOC EDIT CHANGE - JOBS
+#define JOB_TAPSTER "Anarchy Rose Employee" // APOC EDIT CHANGE - JOBS
 #define JOB_BRUISER "Bruiser"
 #define JOB_EMISSARY "Emissary"
 #define JOB_SWEEPER "Sweeper"
 
 //Tremere
-#define JOB_CHANTRY_ARCHIVIST "Chantry Archivist"
-#define JOB_CHANTRY_REGENT "Chantry Regent"
-#define JOB_CHANTRY_GARGOYLE "Chantry Gargoyle"
+#define JOB_CHANTRY_ARCHIVIST "Archivist" // APOC EDIT CHANGE START - JOBS
+#define JOB_CHANTRY_REGENT "Regent"
+#define JOB_CHANTRY_GARGOYLE "Gargoyle" // APOC EDIT CHANGE END - JOBS
 
 //Tzimisce
 #define JOB_BOGATYR_CAPTAIN "Bogatyr Captain" // APOC EDIT ADD - JOBS - (Voivode)
