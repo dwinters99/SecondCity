@@ -35,7 +35,7 @@
 
 //Anarch
 #define JOB_BARON "Baron"
-#define JOB_TAPSTER "Anarchy Rose Employee" // APOC EDIT CHANGE - JOBS
+#define JOB_TAPSTER "Retinue" // APOC EDIT CHANGE - JOBS
 #define JOB_BRUISER "Bruiser"
 #define JOB_EMISSARY "Emissary"
 #define JOB_SWEEPER "Sweeper"
